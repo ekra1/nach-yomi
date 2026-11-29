@@ -1,8 +1,14 @@
 {
-  "checked_at": "2026-11-28T22:30:59Z",
+  "checked_at": "2026-11-29T03:47:01Z",
   "source": "https://anchor.fm/s/11165f74/podcast/rss",
   "completed": [],
   "pending_reviews": [],
-  "awaiting_audio": [],
+  "awaiting_audio": [
+    {
+      "id": "xnt6KwSEqsw",
+      "title": "Yechezkel 25 - Downfall of the Nations Around Israel",
+      "reason": "Matching public podcast audio not published yet"
+    }
+  ],
   "errors": []
 }

@@ -1,12 +1,21 @@
 {
- "updated": "2026-11-28T22:30:59Z",
- "last_ok": 1795905059412,
- "count": 76,
+ "updated": "2026-11-29T03:47:01Z",
+ "last_ok": 1795924021364,
+ "count": 77,
  "source": {
   "playlist": "https://www.youtube.com/playlist?list=PLSK0XEJA9jdw",
   "channel": "https://www.youtube.com/channel/UC-BXhEPqRXcCeyiWu8iTYpg"
  },
  "items": [
+  {
+   "id": "xnt6KwSEqsw",
+   "title": "Yechezkel 25 - Downfall of the Nations Around Israel",
+   "sefer": "yechezkel",
+   "perek": 25,
+   "published": "2026-11-29T03:23:48+00:00",
+   "duration": 0,
+   "audio": false
+  },
   {
    "id": "TnXson_41EE",
    "title": "Yechezkel 24 - The Gift of Mourning",
