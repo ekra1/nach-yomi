@@ -1,14 +1,24 @@
 {
-  "checked_at": "2026-11-29T03:47:01Z",
+  "checked_at": "2026-11-29T18:02:23Z",
   "source": "https://anchor.fm/s/11165f74/podcast/rss",
-  "completed": [],
-  "pending_reviews": [],
-  "awaiting_audio": [
+  "completed": [
+    "xnt6KwSEqsw",
+    "61cB1T4k7ZM"
+  ],
+  "pending_reviews": [
+    {
+      "id": "61cB1T4k7ZM",
+      "title": "Yechezkel 26 - What animates you? ",
+      "caption": "c/61cB1T4k7ZM.json",
+      "audio": "audio/61cB1T4k7ZM.m4a"
+    },
     {
       "id": "xnt6KwSEqsw",
       "title": "Yechezkel 25 - Downfall of the Nations Around Israel",
-      "reason": "Matching public podcast audio not published yet"
+      "caption": "c/xnt6KwSEqsw.json",
+      "audio": "audio/xnt6KwSEqsw.m4a"
     }
   ],
+  "awaiting_audio": [],
   "errors": []
 }
