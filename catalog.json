@@ -1,12 +1,21 @@
 {
- "updated": "2026-11-30T04:18:33Z",
- "last_ok": 1796012313987,
- "count": 78,
+ "updated": "2026-11-30T17:50:04Z",
+ "last_ok": 1796061004686,
+ "count": 79,
  "source": {
   "playlist": "https://www.youtube.com/playlist?list=PLSK0XEJA9jdw",
   "channel": "https://www.youtube.com/channel/UC-BXhEPqRXcCeyiWu8iTYpg"
  },
  "items": [
+  {
+   "id": "3GNmyTGHx7Q",
+   "title": "Yechezkel 27 - Where Wealth can Lead ",
+   "sefer": "yechezkel",
+   "perek": 27,
+   "published": "2026-11-30T12:47:45+00:00",
+   "duration": 261,
+   "audio": true
+  },
   {
    "id": "61cB1T4k7ZM",
    "title": "Yechezkel 26 - What animates you? ",
