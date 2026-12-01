@@ -1,17 +1,8 @@
 {
-  "checked_at": "2026-11-30T17:50:04Z",
+  "checked_at": "2026-12-01T02:38:23Z",
   "source": "https://anchor.fm/s/11165f74/podcast/rss",
-  "completed": [
-    "3GNmyTGHx7Q"
-  ],
-  "pending_reviews": [
-    {
-      "id": "3GNmyTGHx7Q",
-      "title": "Yechezkel 27 - Where Wealth can Lead ",
-      "caption": "c/3GNmyTGHx7Q.json",
-      "audio": "audio/3GNmyTGHx7Q.m4a"
-    }
-  ],
+  "completed": [],
+  "pending_reviews": [],
   "awaiting_audio": [],
   "errors": []
 }
