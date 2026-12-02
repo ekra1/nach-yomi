@@ -1,14 +1,17 @@
 {
-  "checked_at": "2026-12-02T13:58:18Z",
+  "checked_at": "2026-12-02T17:50:54Z",
   "source": "https://anchor.fm/s/11165f74/podcast/rss",
-  "completed": [],
-  "pending_reviews": [],
-  "awaiting_audio": [
+  "completed": [
+    "J4OpCDk2cEA"
+  ],
+  "pending_reviews": [
     {
       "id": "J4OpCDk2cEA",
       "title": "Yechezkel 29 - Crocodile Magic, Dream Fulfilment, saying thank you to chatGPT, how to read the news ",
-      "reason": "Matching public podcast audio not published yet"
+      "caption": "c/J4OpCDk2cEA.json",
+      "audio": "audio/J4OpCDk2cEA.m4a"
     }
   ],
+  "awaiting_audio": [],
   "errors": []
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T13:58:18Z",
- "last_ok": 1796219898978,
+ "updated": "2026-12-02T17:50:54Z",
+ "last_ok": 1796233854634,
  "count": 81,
  "source": {
   "playlist": "https://www.youtube.com/playlist?list=PLSK0XEJA9jdw",
@@ -13,8 +13,8 @@
    "sefer": "yechezkel",
    "perek": 29,
    "published": "2026-12-02T13:08:29+00:00",
-   "duration": 0,
-   "audio": false
+   "duration": 320,
+   "audio": true
   },
   {
    "id": "KH3WNRjYnhg",
