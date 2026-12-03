@@ -1,12 +1,21 @@
 {
- "updated": "2026-12-02T17:50:54Z",
- "last_ok": 1796233854634,
- "count": 81,
+ "updated": "2026-12-03T17:56:30Z",
+ "last_ok": 1796320590781,
+ "count": 82,
  "source": {
   "playlist": "https://www.youtube.com/playlist?list=PLSK0XEJA9jdw",
   "channel": "https://www.youtube.com/channel/UC-BXhEPqRXcCeyiWu8iTYpg"
  },
  "items": [
+  {
+   "id": "cGgcYlggxcg",
+   "title": "Yechezkel 30 - Collapsing time, not skipping steps ",
+   "sefer": "yechezkel",
+   "perek": 30,
+   "published": "2026-12-03T12:58:40+00:00",
+   "duration": 194,
+   "audio": true
+  },
   {
    "id": "J4OpCDk2cEA",
    "title": "Yechezkel 29 - Crocodile Magic, Dream Fulfilment, saying thank you to chatGPT, how to read the news ",
