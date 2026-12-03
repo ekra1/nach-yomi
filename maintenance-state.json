@@ -1,17 +1,8 @@
 {
-  "checked_at": "2026-12-03T17:56:30Z",
+  "checked_at": "2026-12-03T18:17:41Z",
   "source": "https://anchor.fm/s/11165f74/podcast/rss",
-  "completed": [
-    "cGgcYlggxcg"
-  ],
-  "pending_reviews": [
-    {
-      "id": "cGgcYlggxcg",
-      "title": "Yechezkel 30 - Collapsing time, not skipping steps ",
-      "caption": "c/cGgcYlggxcg.json",
-      "audio": "audio/cGgcYlggxcg.m4a"
-    }
-  ],
+  "completed": [],
+  "pending_reviews": [],
   "awaiting_audio": [],
   "errors": []
 }
