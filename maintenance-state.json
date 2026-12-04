@@ -1,8 +1,17 @@
 {
-  "checked_at": "2026-12-04T11:34:38Z",
+  "checked_at": "2026-12-04T17:55:09Z",
   "source": "https://anchor.fm/s/11165f74/podcast/rss",
-  "completed": [],
-  "pending_reviews": [],
+  "completed": [
+    "yIaD9nDhpdk"
+  ],
+  "pending_reviews": [
+    {
+      "id": "yIaD9nDhpdk",
+      "title": "Yechezkel 31 - The Torah’s View of Power ",
+      "caption": "c/yIaD9nDhpdk.json",
+      "audio": "audio/yIaD9nDhpdk.m4a"
+    }
+  ],
   "awaiting_audio": [],
   "errors": []
 }

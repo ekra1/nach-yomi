@@ -1,12 +1,21 @@
 {
- "updated": "2026-12-04T11:34:38Z",
- "last_ok": 1796384078788,
- "count": 82,
+ "updated": "2026-12-04T17:55:09Z",
+ "last_ok": 1796406909409,
+ "count": 83,
  "source": {
   "playlist": "https://www.youtube.com/playlist?list=PLSK0XEJA9jdw",
   "channel": "https://www.youtube.com/channel/UC-BXhEPqRXcCeyiWu8iTYpg"
  },
  "items": [
+  {
+   "id": "yIaD9nDhpdk",
+   "title": "Yechezkel 31 - The Torah’s View of Power ",
+   "sefer": "yechezkel",
+   "perek": 31,
+   "published": "2026-12-04T13:17:45+00:00",
+   "duration": 233,
+   "audio": true
+  },
   {
    "id": "cGgcYlggxcg",
    "title": "Yechezkel 30 - Collapsing time, not skipping steps ",
