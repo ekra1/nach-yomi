@@ -1,12 +1,21 @@
 {
- "updated": "2026-12-05T22:43:41Z",
- "last_ok": 1796510621895,
- "count": 83,
+ "updated": "2026-12-06T04:00:24Z",
+ "last_ok": 1796529624288,
+ "count": 84,
  "source": {
   "playlist": "https://www.youtube.com/playlist?list=PLSK0XEJA9jdw",
   "channel": "https://www.youtube.com/channel/UC-BXhEPqRXcCeyiWu8iTYpg"
  },
  "items": [
+  {
+   "id": "K72h1pDhqyU",
+   "title": "Yechezkel 32 - Abarbanel and Malbim on the War of Gog Umagog",
+   "sefer": "yechezkel",
+   "perek": 32,
+   "published": "2026-12-05T23:41:29+00:00",
+   "duration": 0,
+   "audio": false
+  },
   {
    "id": "yIaD9nDhpdk",
    "title": "Yechezkel 31 - The Torah’s View of Power ",
