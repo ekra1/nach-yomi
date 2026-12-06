@@ -1,20 +1,29 @@
 {
- "updated": "2026-12-06T04:00:24Z",
- "last_ok": 1796529624288,
- "count": 84,
+ "updated": "2026-12-06T17:51:54Z",
+ "last_ok": 1796579514492,
+ "count": 85,
  "source": {
   "playlist": "https://www.youtube.com/playlist?list=PLSK0XEJA9jdw",
   "channel": "https://www.youtube.com/channel/UC-BXhEPqRXcCeyiWu8iTYpg"
  },
  "items": [
   {
+   "id": "mpgpUED9RWE",
+   "title": "Yechezkel 33 - Edu-tainment - the good and bad, never giving up hope ",
+   "sefer": "yechezkel",
+   "perek": 33,
+   "published": "2026-12-06T15:53:24+00:00",
+   "duration": 321,
+   "audio": true
+  },
+  {
    "id": "K72h1pDhqyU",
    "title": "Yechezkel 32 - Abarbanel and Malbim on the War of Gog Umagog",
    "sefer": "yechezkel",
    "perek": 32,
    "published": "2026-12-05T23:41:29+00:00",
-   "duration": 0,
-   "audio": false
+   "duration": 223,
+   "audio": true
   },
   {
    "id": "yIaD9nDhpdk",

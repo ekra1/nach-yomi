@@ -1,14 +1,24 @@
 {
-  "checked_at": "2026-12-06T04:00:24Z",
+  "checked_at": "2026-12-06T17:51:54Z",
   "source": "https://anchor.fm/s/11165f74/podcast/rss",
-  "completed": [],
-  "pending_reviews": [],
-  "awaiting_audio": [
+  "completed": [
+    "K72h1pDhqyU",
+    "mpgpUED9RWE"
+  ],
+  "pending_reviews": [
+    {
+      "id": "mpgpUED9RWE",
+      "title": "Yechezkel 33 - Edu-tainment - the good and bad, never giving up hope ",
+      "caption": "c/mpgpUED9RWE.json",
+      "audio": "audio/mpgpUED9RWE.m4a"
+    },
     {
       "id": "K72h1pDhqyU",
       "title": "Yechezkel 32 - Abarbanel and Malbim on the War of Gog Umagog",
-      "reason": "Matching public podcast audio not published yet"
+      "caption": "c/K72h1pDhqyU.json",
+      "audio": "audio/K72h1pDhqyU.m4a"
     }
   ],
+  "awaiting_audio": [],
   "errors": []
 }
